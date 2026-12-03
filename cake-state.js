@@ -1,0 +1,4 @@
+// Pure editor history: one completed gesture is one undoable action.
+export function createHistory(initial){let current=structuredClone(initial),past=[],future=[];return {get value(){return structuredClone(current)},get canUndo(){return past.length>0},get canRedo(){return future.length>0},commit(next){if(JSON.stringify(next)===JSON.stringify(current))return;past.push(current);if(past.length>100)past.shift();current=structuredClone(next);future=[]},undo(){if(past.length){future.push(current);current=past.pop()}return this.value},redo(){if(future.length){past.push(current);current=future.pop()}return this.value}}}
+export function validCakePoint(x,y,candle=false){if(candle)return ((x-.5)/.25)**2+((y-.23)/.105)**2<=1;return y>=.13&&y<=.83&&x>=(y<.48?.25:.17)&&x<=(y<.48?.75:.83)}
+export function pointerPoint(rect,x,y){return {x:(x-rect.left)/rect.width,y:(y-rect.top)/rect.height}}
