@@ -1,0 +1,6 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {towerStable,foodSelectionComplete,treePoint} from '../game-rules.js';
+test('tower experiment accepts supported widths and rejects a wider unsupported gift',()=>{assert(towerStable([220,155,100]));assert(!towerStable([100,155,220]));assert(!towerStable([220,100,155]));assert(!towerStable([220]));assert(towerStable([155,155]))});
+test('food alternatives share categories without excluding another valid meal',()=>{assert(!foodSelectionComplete({0:1,1:4,2:5}));assert(foodSelectionComplete({0:2,1:3,2:6,3:7}));assert(foodSelectionComplete({0:0,1:4,2:5,3:7}))});
+test('ornaments and reused pieces stay inside a recognizable triangular tree',()=>{assert(treePoint(.5,.2));assert(treePoint(.3,.8));assert(!treePoint(.1,.3));assert(!treePoint(.5,.95))});
+const rgb=h=>h.match(/[a-f0-9]{2}/gi).map(x=>{let c=parseInt(x,16)/255;return c<=.04045?c/12.92:((c+.055)/1.055)**2.4});const luminance=h=>rgb(h).reduce((s,c,i)=>s+c*[.2126,.7152,.0722][i],0);const contrast=(a,b)=>(Math.max(luminance(a),luminance(b))+.05)/(Math.min(luminance(a),luminance(b))+.05);
+test('opaque UI text palettes meet normal-text AA contrast',()=>{for(const bg of ['fff8e9','dceffc','e2eed5','ffead3'])assert(contrast('173a51',bg)>=4.5);assert(contrast('ffffff','005a91')>=4.5)});
