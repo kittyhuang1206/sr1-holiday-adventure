@@ -1,5 +1,5 @@
-import {createHistory} from './cake-state.js?v=4.1';
-import {validTreePoint} from './game-rules.js?v=4.1';
+import {createHistory} from './cake-state.js?v=4.2';
+import {validTreePoint} from './game-rules.js?v=4.2';
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const names=['bauble-red','bauble-blue','star','heart','bow'];
 const src=n=>['star','heart','bow'].includes(n)?`assets/props/${n}.png`:`assets/polish/${n}.webp`;

@@ -1,15 +1,16 @@
 // Central educational content and event settings.
-// Public community edition: generic celebration; staff preview disabled.
+// Internal staff edition: birthday reveal is enabled without a preview requirement.
+// Set internalStaffBirthday to false for a future public edition.
 export const settings = {
   "eventYear": 2026,
-  "version": "4.1",
+  "version": "4.2",
   "calendarMode": "all-available",
-  "allowPreview": false,
+  "allowPreview": true,
   "programCopyStatus": "Source-verified summaries; organizational sign-off requested before publication",
-  "internalStaffBirthday": false,
+  "internalStaffBirthday": true,
   "birthday": {
-    "title": "Happy Birthday, Explorer!",
-    "date": "A celebration of curiosity",
+    "title": "Happy Birthday, Kitty!",
+    "date": "December 6",
     "message": "May your day be filled with curiosity, creativity, and joy!"
   },
   "mission": "Making education, health, and technology available to all.",
@@ -18,25 +19,25 @@ export const settings = {
   "programs": [
     {
       "title": "C.O.O.L. Zone",
-      "text": "SR1’s C.O.O.L. Zone supports learning beyond school hours and connects learners with college and career exploration.",
+      "text": "Our C.O.O.L. Zone connects learning beyond school hours with college and career discovery.",
       "icon": "people",
-      "source": "https://www.sr1tech.org/registration-cool-zone"
+      "source": "https://www.sr1tech.org/programs"
     },
     {
       "title": "C.O.O.L. Literacy",
-      "text": "SR1’s Literacy Project builds reading comprehension and writing skills. Shared reading and book clubs make learning a group discovery.",
+      "text": "Our C.O.O.L. Literacy Project helps learners grow through reading, writing, and shared books.",
       "icon": "book",
       "source": "https://www.sr1tech.org/programs"
     },
     {
       "title": "Robotics",
-      "text": "SR1’s Team SCARLET introduces STEM through building and programming robots, guided by STEM mentors.",
+      "text": "Our Team SCARLET explores STEM by building and programming robots with guidance from mentors.",
       "icon": "robot",
       "source": "https://www.sr1tech.org/programs"
     },
     {
       "title": "GO! Wild in Nature",
-      "text": "SR1’s GO! Wild in Nature connects learners with Mississippi wildlife, habitats, and watershed learning through hands-on exploration.",
+      "text": "Our GO! Wild in Nature experiences connect learners with Mississippi wildlife, habitats, and waterways.",
       "icon": "leaf",
       "source": "https://www.sr1tech.org/programs"
     }
@@ -144,13 +145,13 @@ export const days = [
     "day": 5
   },
   {
-    "title": "A Birthday Surprise!",
+    "title": "A Special Birthday Surprise!",
     "type": "cake",
     "wish": "May your days be filled with curiosity, creativity, and joy!",
     "instruction": "Choose a tool. Decorate your cake. Light the candles and make a wish.",
     "takeaway": "Celebrations bring people together. Share a wish for a kinder, more curious world.",
     "day": 6,
-    "subtitle": "Let’s decorate a birthday cake together!"
+    "subtitle": "December 6 is our STEM Learning Designer’s birthday. Let’s decorate a cake together!"
   },
   {
     "title": "Discover What We Do",
@@ -324,7 +325,7 @@ export const days = [
     "title": "Explore SR1 CPSA",
     "type": "seek",
     "subtitle": "Discover our STEM and college preparatory learning community!",
-    "instruction": "Explore five learning tools in our SR1 CPSA classroom. Discover how we ask, create, and learn together.",
+    "instruction": "Discover our STEM and college preparatory learning community! Tap the five learning tools.",
     "scene": "lab",
     "items": [
       [
