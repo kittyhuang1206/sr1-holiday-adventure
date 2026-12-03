@@ -1,0 +1,16 @@
+{
+  "version": "4.2",
+  "localOnly": true,
+  "files": {
+    "index.html": "d1f52f7da85f6c589f2f58f04cbb9c6b68deff7a149a31377fbb24218234ff40",
+    "app.js": "dfc7bd54920c662548546b2edc7bb796a1db9db0f52a7ba94a3cb821ebcb5e07",
+    "config.js": "5d4a818e6167fe825a1c8010b56b966429936fd98a59f40c117efab036535ef4",
+    "immersive.js": "d629c0adc8bd9572ece012e93e66b4a60eb9149f6ec89bed7fdbdfda25692a4b",
+    "cake-editor.js": "c10e5be4d6dd3d2b427264c12ea98b1e69aa3cdc3da492909c9e7a4c9345faa7",
+    "sr1-connections.js": "464680cbcf9923eb6dbb0dfa9aaace3e655dd8629d17bf2932a8f9ce56007cb5",
+    "community.css": "42e3244e93c55aaf09d8cf7a1683d3d9915a5a5d0c1761b9c8ee762e811b9f0d",
+    "acceptance-games.js": "166efd6945d709f5aaf61d7e2ea36b22a603b1a5192ff8ed3d6d60dff18cdaca",
+    "polish-games.js": "1b860b6f612a60271a7543426aca76246472fff98eee5eb0dcda9d718e8147c3",
+    "release-games.js": "35efdbbf2cfee79fc5ed741c92c3748e5dd671034688d2aa434630d56f13f555"
+  }
+}

@@ -1,0 +1,10 @@
+
+> sr1-24-days-of-discovery@4.2.0 build
+> node scripts/build.mjs
+
+Internal staff application built in dist/
+
+> sr1-24-days-of-discovery@4.2.0 build:public
+> node scripts/build.mjs --public
+
+Public community application built in dist-public/

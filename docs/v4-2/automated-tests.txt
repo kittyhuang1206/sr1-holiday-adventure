@@ -1,0 +1,33 @@
+
+> sr1-24-days-of-discovery@4.2.0 test
+> node --test tests/*.test.mjs
+
+✔ star topper extends above branches without allowing other ornaments there (0.522958ms)
+✔ tree editing history restores count and five-ornament eligibility (0.9445ms)
+✔ clean paper and cardboard allow reuse as well as recycling (0.73725ms)
+✔ both builds inherit unrestricted calendar configuration without moving progress year (0.063708ms)
+✔ add, move, delete, stroke and clear round-trip through independent history actions (1.346125ms)
+✔ a new edit replaces redo and history cannot be mutated by consumers (0.107375ms)
+✔ responsive pointer coordinates map precisely and reject outside cake/candle positions (0.60275ms)
+✔ all 24 discoveries have contextual links limited to official SR1 sites (3.790583ms)
+✔ finale connects to all three official sites and the village has five information entries (0.45775ms)
+✔ birthday review retains personalization and unrestricted saved progress configuration (0.433792ms)
+✔ tower experiment accepts supported widths and rejects a wider unsupported gift (0.367417ms)
+✔ food alternatives share categories without excluding another valid meal (0.073417ms)
+✔ ornaments and reused pieces stay inside a recognizable triangular tree (0.053917ms)
+✔ opaque UI text palettes meet normal-text AA contrast (0.147875ms)
+✔ all dates appear exactly once and all days have content (0.753084ms)
+✔ all valid activities remain available regardless of date or edition (0.414042ms)
+✔ December date suggests a house without controlling access (3.608875ms)
+✔ certificate unlocks with all unique discoveries, independent of completion order (0.284917ms)
+✔ stars are unique and malformed persisted data is filtered (0.542ms)
+✔ internal edition birthday defaults on and is independent of preview (0.169084ms)
+✔ robot has a valid path and obstacles reject collisions (0.282209ms)
+ℹ tests 21
+ℹ suites 0
+ℹ pass 21
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 79.008583
