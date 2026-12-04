@@ -1,4 +1,4 @@
-import {saveGratitude} from './village-games.js?v=4.2';
+import {saveGratitude} from './village-games.js?v=4.3';
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const safe=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 export const collegeGuides=[

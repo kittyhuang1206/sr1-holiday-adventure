@@ -1,42 +1,30 @@
-# SR1 — 24 Days of Discovery · V4.2
+# SR1 — 24 Days of Discovery
 
-A static, browser-local learning adventure with the approved wool-felt village and SR1 branding. All 24 activities are immediately available in both release editions. Explore in any order, complete several on one day, and replay freely. The December date suggests a house; it never restricts access.
+A single public holiday learning adventure with 24 wool-felt activities, SR1 branding, personalized Day 6 birthday celebration, and classroom-friendly access.
 
-**Current local preview:** http://127.0.0.1:4173/?v=4.2 — no Staff Preview required. The footer and optional Staff menu identify V4.2. The complete review screenshot gallery is retained in the local working project at `/docs/v4-2/index.html`. It is not part of the lightweight website upload.
+## Run and publish
 
-## Run, test and build
+Node.js 18+ is sufficient; no dependency installation is needed.
 
-Use Node.js 18+. No dependency installation is needed.
+- `npm start`: local preview at http://127.0.0.1:4173/.
+- `npm test`: 22 automated tests.
+- `npm run build`: one public release in `dist/`.
+- GitHub Pages serves the application from the repository root. Keep `index.html`, runtime JavaScript/CSS, and the complete nested `assets/` directory together. All URLs are relative and work under the repository's Pages path.
 
-- `npm start`: working-source server on port 4173, with no-store headers.
-- `npm test`: 21 automated tests.
-- `npm run build`: Internal Staff Edition in `dist/`.
-- `npm run build:public`: Public Community Edition in `dist-public/`.
+All 24 activities are immediately available, in any order, with unrestricted replay. `?day=1` through `?day=24` open activities directly. The current December date suggests a house without restricting access. There is no visible Staff Preview or separate public/internal edition.
 
-Both builds include all 24 activities and unrestricted direct URLs such as `?day=24`. The Internal Staff Edition retains the personalized Day 6 birthday surprise and development/testing-only Staff Preview (`?preview=staff`) with separate practice progress. The Public Community Edition disables that preview and strips the personal birthday name/date from its distributed configuration. `vercel.json` uses the public build by default. Do not deploy until approved.
+## Saved progress and rewards
 
-## Calendar and saved data
+Saved discoveries remain under `sr1-discovery-2026`. Legacy preview discoveries merge into normal progress without deleting the legacy data. One unique discovery star is awarded per activity. Existing tree and cake drafts retain their normal storage keys. Day 6 retains Kitty's personalized December 6 birthday surprise. The Explorer Certificate unlocks after all 24 discoveries, independent of date. Its completion panel appears on Day 24 after all 24 are complete; the homepage also provides access once earned.
 
-The friendly welcome is: “Explore 24 holiday discoveries at your own pace! Open one each day or enjoy several whenever you like.”
+## Reviewed improvements
 
-All houses show available or completed states; completed houses retain their stars. During December 1–24, the current date has a subtle golden suggestion marker. Calendar logic does not depend on the event year for access. The event/storage year remains 2026, preserving existing normal and preview progress keys. No progress reset or migration is required. Stars remain unique per activity.
+The latest release separates sharp gameplay from softened decorative scenes, improves tool/card structure, removes homepage artwork/text collisions, and preserves the felt environments. The mobile memory board uses two columns. The robot mascot has a clean transparent cutout. The unused connections/keepsakes shortcut was removed; contextual SR1 content remains accessible below rewards.
 
-The Explorer Certificate unlocks immediately when the last missing activity is completed, whichever day that is and regardless of the real date. It is shown on that reward screen and is available from the completed homepage. The finale itself is always available.
+Official SR1 links, progress tracking, all activity mechanics, cake export, tree editing, and final passport remain available. Personal notes and creations stay in the player's browser; no server account or database is required.
 
-## Acceptance fixes
+## Validation
 
-The tree supports selection, dragging, keyboard movement/deletion, undo/redo, clear confirmation and a dedicated topper area; its customized artwork is preserved on the reward. Hitboxes remain fixed during object discovery, including when inventory checkmarks appear. The cake has a bounded two-column decorating grid and optional advanced tools. Robot command tracks align. The greenhouse remains illustrated and its tools stay reachable. Protein includes chicken, fish, eggs and beans. Snowflakes support undo/redo and three branch patterns. SR1 CPSA has five meaningful learning discoveries. Recycling clearly selects the next material and accepts multiple sensible destinations. Gratitude controls include visible color swatches and local custom text.
+22 automated tests and the production build pass. Initial layouts for all 24 activities were checked at seven viewport sizes (1440×900, 1280×800, 1024×768, 1180×820, 768×1024, 820×1180, 390×844), including visible tool-label containment, direct image/label intersections, missing images, and horizontal overflow. The previous full playthrough covered all 24 activities; not every gameplay path was repeated after the last visual-only changes. Viewport checks do not substitute for physical iPad/touch testing.
 
-## V4.2 changes and local review
-
-Five existing village buildings now open SR1 information panels. About introduces all three official websites and the requested creator credit. All 24 rewards include concise contextual official resources. Day 7 and Day 17 introduce our programs and school. Day 6 has a smaller, warmer birthday message, actual cake artwork and viewport-aware visible essential controls. Tablet refinements preserve the existing illustrations and gameplay.
-
-All module and stylesheet versions are 4.2. No service worker is registered. No player storage key or event year changed. Optional advanced content and extended reward resources can scroll with visible cues; core Day 6 actions fit all six requested tablet viewports.
-
-V4.2 release update requested December 3, 2026. GitHub Pages: https://kittyhuang1206.github.io/sr1-holiday-adventure/. The V4.1 backup and detailed screenshot gallery are retained in the local working project.
-
-## Data, QA and release
-
-Completed days, tree drafts and optional card text stay in browser-local storage. Cake and recycled-tree designs can be exported but are not restored after reload. No account is required. Pointer and keyboard focus are handled separately, and reduced-motion rules are retained.
-
-See `docs/v4-2/index.html`, `QA.md`, `LINKS.md`, `CONTENT-APPROVAL.md`, the 144 screenshots and automated test results. The complete normal-mode playthrough and final viewport evidence are included. Physical touch, native touch simulation, audible output, cross-browser and OS download-dialog certification remain explicit limits. Organizational sign-off is still required before publication. Existing Vercel instructions remain archived in `docs/v4-1/VERCEL.md`.
+Historic release notes remain under `docs/`; old edition instructions there describe archived releases, not the current build.

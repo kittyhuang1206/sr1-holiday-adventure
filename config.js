@@ -1,13 +1,11 @@
 // Central educational content and event settings.
-// Internal staff edition: birthday reveal is enabled without a preview requirement.
-// Set internalStaffBirthday to false for a future public edition.
+// Single public release. Personal birthday celebration remains enabled.
 export const settings = {
   "eventYear": 2026,
-  "version": "4.2",
+  "version": "4.3",
   "calendarMode": "all-available",
-  "allowPreview": true,
   "programCopyStatus": "Source-verified summaries; organizational sign-off requested before publication",
-  "internalStaffBirthday": true,
+  "personalizedBirthday": true,
   "birthday": {
     "title": "Happy Birthday, Kitty!",
     "date": "December 6",
@@ -148,10 +146,10 @@ export const days = [
     "title": "A Special Birthday Surprise!",
     "type": "cake",
     "wish": "May your days be filled with curiosity, creativity, and joy!",
-    "instruction": "Choose a tool. Decorate your cake. Light the candles and make a wish.",
+    "instruction": "Let’s decorate a cake together!",
     "takeaway": "Celebrations bring people together. Share a wish for a kinder, more curious world.",
     "day": 6,
-    "subtitle": "December 6 is our STEM Learning Designer’s birthday. Let’s decorate a cake together!"
+    "subtitle": "December 6 is our STEM Learning Designer’s birthday."
   },
   {
     "title": "Discover What We Do",

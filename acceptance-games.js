@@ -1,6 +1,6 @@
-import {treeEditor} from './tree-editor.js?v=4.2';
-import {createHistory} from './cake-state.js?v=4.2';
-import {materialDestinations} from './game-rules.js?v=4.2';
+import {treeEditor} from './tree-editor.js?v=4.3';
+import {createHistory} from './cake-state.js?v=4.3';
+import {materialDestinations} from './game-rules.js?v=4.3';
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 export function installAcceptanceGames(games,ctx){
  games.decorate=()=>treeEditor(ctx);
