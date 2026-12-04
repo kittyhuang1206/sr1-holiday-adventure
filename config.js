@@ -2,7 +2,7 @@
 // Single public release. Personal birthday celebration remains enabled.
 export const settings = {
   "eventYear": 2026,
-  "version": "4.3",
+  "version": "4.4",
   "calendarMode": "all-available",
   "programCopyStatus": "Source-verified summaries; organizational sign-off requested before publication",
   "personalizedBirthday": true,
@@ -31,7 +31,7 @@ export const settings = {
       "title": "Robotics",
       "text": "Our Team SCARLET explores STEM by building and programming robots with guidance from mentors.",
       "icon": "robot",
-      "source": "https://www.sr1tech.org/programs"
+      "source": "https://www.sr1robotics.com/"
     },
     {
       "title": "GO! Wild in Nature",
@@ -375,7 +375,7 @@ export const days = [
       [
         "Workplace learning",
         "engineer",
-        "Learn with mentors and gain skills through supervised experience."
+        "Build skills with mentors through supervised work."
       ]
     ],
     "instruction": "Visit all three pathways. Discover a different way to keep learning.",
@@ -385,7 +385,7 @@ export const days = [
   {
     "title": "Sustainable Christmas",
     "type": "sort",
-    "instruction": "Choose a material, then the best place for it. Local recycling rules can vary.",
+    "instruction": "Reuse first! All four items can be used again. Clean paper and cardboard can also be recycled if you cannot reuse them.",
     "items": [
       [
         "Gift box",

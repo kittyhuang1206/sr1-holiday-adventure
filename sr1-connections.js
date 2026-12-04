@@ -1,6 +1,7 @@
 // Official destinations checked December 3, 2026. Educational links never gate play.
 export const sources = {
  mission:{title:'About Us · SR1',url:'https://www.sr1tech.org/about'},
+ robotics:{title:'SR1 Robotics',url:'https://www.sr1robotics.com/'},
  programs:{title:'Programs · SR1',url:'https://www.sr1tech.org/programs'},
  team:{title:'SR1 Team',url:'https://www.sr1tech.org/about-1'},
  contact:{title:'Contact · SR1',url:'https://www.sr1tech.org/contact'},
@@ -36,7 +37,7 @@ const entries=[
  ['Building and testing are ways to learn. Discover our school’s approach to investigating ideas.',links(['Discover Hands-On Learning','learning'])],
  ['Thoughtful creations help us celebrate one another. Meet the people behind our learning community.',links(['Meet the SR1 Team','team'])],
  ['Our C.O.O.L. programs connect learning with opportunities beyond the classroom.',links(['Explore Our Programs','programs'])],
- ['A sequence of commands can bring an idea to life. See how our scholars used Scratch to create stories and animations.',links(['See Our Scholars Code','coding'])],
+ ['Building and programming robots helps us practice teamwork, problem-solving, and STEM skills. Explore SR1 Robotics.',links(['Explore SR1 Robotics','robotics'])],
  ['Curiosity helps us imagine future studies. Read about our scholars’ college exploration experiences.',links(['Discover College Opportunities','college'])],
  ['A growing plant invites careful observation. Explore our agriculture education and research.',links(['Discover Agriculture & Food Science','agriculture'],['See Science in Action','research'])],
  ['Creative construction starts with an idea and improves through testing. Explore STEM-infused learning at our school.',links(['Explore Our Learning Approach','learning'])],

@@ -1,5 +1,5 @@
-import {settings} from './config.js?v=4.3';
-import {createHistory,validCakePoint,pointerPoint} from './cake-state.js?v=4.3';
+import {settings} from './config.js?v=4.4';
+import {createHistory,validCakePoint,pointerPoint} from './cake-state.js?v=4.4';
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const sprite=n=>`assets/props/${n}.png`;
 const image=n=>`<img src="${sprite(n)}" alt="" draggable="false">`;

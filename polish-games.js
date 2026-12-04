@@ -1,4 +1,4 @@
-import {towerStable,foodSelectionComplete,treePoint} from './game-rules.js?v=4.3';
+import {towerStable,foodSelectionComplete,treePoint} from './game-rules.js?v=4.4';
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const asset=(n,alt='',cls='')=>`<img class="${cls}" src="assets/polish/${n}.webp" alt="${alt}" draggable="false">`;
 const prop=(n,cls='')=>`<img class="${cls}" src="assets/village-props/${n}.webp" alt="" draggable="false">`;
