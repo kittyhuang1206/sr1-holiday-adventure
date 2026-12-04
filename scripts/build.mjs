@@ -1,8 +1,5 @@
 import fs from 'node:fs';
-const publicEdition=process.argv.includes('--public');
-const target=publicEdition?'dist-public':'dist';
+const target='dist';
 fs.rmSync(target,{recursive:true,force:true});fs.mkdirSync(target);
-for(const f of ['index.html','styles.css','app.js','config.js','logic.js','immersive.js','immersive.css','village.css','polish.css','polish-games.js','release.css','release-games.js','acceptance.css','acceptance-games.js','tree-editor.js','game-rules.js','cake-editor.js','cake-state.js','village-games.js','sr1-connections.js','community.css','assets'])fs.cpSync(f,target+'/'+f,{recursive:true});
-if(publicEdition){let config=fs.readFileSync(target+'/config.js','utf8').replace('"allowPreview": true','"allowPreview": false').replace('"internalStaffBirthday": true','"internalStaffBirthday": false').replace('Happy Birthday, Kitty!','Happy Birthday, Explorer!').replace('"date": "December 6"','"date": "A celebration of curiosity"').replace('// Internal staff edition: birthday reveal is enabled without a preview requirement.\n// Set internalStaffBirthday to false for a future public edition.','// Public community edition: generic celebration; staff preview disabled.');config=config.replace('December 6 is our STEM Learning Designer’s birthday. Let’s decorate a cake together!','Let’s celebrate creativity and kindness. Decorate a cake together!');fs.writeFileSync(target+'/config.js',config)}
-if(publicEdition && fs.readFileSync(target+'/config.js','utf8').includes('Happy Birthday, Kitty!'))throw new Error('Personal birthday greeting in public build');
-console.log(`${publicEdition?'Public community':'Internal staff'} application built in ${target}/`);
+for(const f of ['index.html','styles.css','app.js','config.js','logic.js','immersive.js','immersive.css','village.css','polish.css','polish-games.js','release.css','release-games.js','acceptance.css','acceptance-games.js','tree-editor.js','game-rules.js','cake-editor.js','cake-state.js','village-games.js','sr1-connections.js','community.css','public-polish.css','assets'])fs.cpSync(f,target+'/'+f,{recursive:true});
+console.log('Single public application built in dist/');
